@@ -1,0 +1,24 @@
+{
+  "name": "rail402",
+  "version": "0.1.0",
+  "displayName": "Rail402 Marketplace",
+  "description": "Discover and pay for APIs in the Rail402 marketplace using x402 + USDC on Base.",
+  "author": "Rail402",
+  "homepage": "https://rail402.app",
+  "type": "mcp-server",
+  "runtime": "node",
+  "entrypoint": "npx -y @rail402/mcp",
+  "compatibleWith": ["base-mcp", "claude-desktop", "cursor"],
+  "env": [
+    { "name": "RAIL402_API_BASE", "required": false, "default": "https://rail402.app", "description": "Rail402 marketplace API base URL." },
+    { "name": "RAIL402_NETWORK", "required": false, "default": "base", "description": "base or base-sepolia." },
+    { "name": "RAIL402_PRIVATE_KEY", "required": false, "secret": true, "description": "Agent wallet key; required only for paid call_service calls." },
+    { "name": "RAIL402_RPC_URL", "required": false, "description": "Optional Base RPC override." }
+  ],
+  "tools": [
+    { "name": "list_services", "description": "Browse the marketplace by category or query." },
+    { "name": "get_service_details", "description": "Fetch schema, price, and docs for a service." },
+    { "name": "call_service", "description": "Execute a paid API call (settles x402 USDC payment)." },
+    { "name": "check_payment_status", "description": "Verify a USDC payment tx on Base." }
+  ]
+}

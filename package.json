@@ -1,0 +1,29 @@
+{
+  "name": "@rail402/mcp",
+  "version": "0.1.0",
+  "description": "MCP server giving Claude, Cursor, and other LLMs direct access to the Rail402 paid-API marketplace on Base.",
+  "license": "MIT",
+  "type": "module",
+  "bin": { "rail402-mcp": "./dist/index.js" },
+  "files": ["dist", "skill", "mcp-config.json", "README.md"],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --clean",
+    "dev": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "start": "node dist/index.js"
+  },
+  "keywords": ["mcp", "model-context-protocol", "rail402", "x402", "base", "usdc", "agent", "base-mcp"],
+  "repository": { "type": "git", "url": "git+https://github.com/rail402/rail402-mcp.git" },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@rail402/x402": "^0.1.0",
+    "viem": "^2.50.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "tsup": "^8.0.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "rail402": {
+      "command": "npx",
+      "args": ["-y", "@rail402/mcp"],
+      "env": {
+        "RAIL402_API_BASE": "https://rail402.app",
+        "RAIL402_NETWORK": "base",
+        "RAIL402_PRIVATE_KEY": "0xYOUR_AGENT_WALLET_PRIVATE_KEY_OPTIONAL"
+      }
+    }
+  }
+}
